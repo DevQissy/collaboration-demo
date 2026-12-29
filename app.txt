@@ -1,2 +1,11 @@
 Collaboration Demo Project
 Version 1.0
+
+Description:
+A lightweight demo repository for practicing team collaboration workflows on GitHub.
+
+Features:
+- Issue-driven task tracking
+- Feature branch development
+- Pull request code reviews
+- Automated CI checks with GitHub Actions
