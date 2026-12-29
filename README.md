@@ -14,3 +14,6 @@ git clone https://github.com/DevQissy/collaboration-demo.git
 3. Commit focused changes and push your branch.
 4. Submit a pull request linking the related issue (`Closes #<issue-number>`).
 5. Address code review feedback before merging.
+
+## Release Notes
+- v1.0: Initial collaboration workflow setup with CI.
