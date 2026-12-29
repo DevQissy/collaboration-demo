@@ -1,2 +1,7 @@
 Collaboration Demo Project
 Version 1.0
+
+Features:
+- Issue-driven workflow
+- Branch-based development
+- Automated CI checks
